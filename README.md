@@ -84,8 +84,8 @@ colour, so you can tell the bins apart at a glance.
 | Key pusher | Lying flat | 4 g | $0.06 |
 
 Filament figures are estimates for the settings below; your slicer's numbers will differ a little.
-One of each bin, ten keys and the key pusher come to about $9.50 in filament with Lightning
-infill, or $10.50 with gyroid.
+One of each bin, ten keys and the key pusher come to about $9.70 in filament with Lightning
+infill, or $10.70 with gyroid.
 
 [^cost]: Costs are for filament only, at $15/kg: a typical price for a 1 kg spool of basic PLA or PETG
     in late 2026. Multipacks often cost about half that. Prices vary by brand and sale, and these
