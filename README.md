@@ -1,5 +1,7 @@
 # Waystation
 
+![Waystation bins holding trading cards, mailers and supplies](images/waystation.jpg)
+
 Modular 3D-printed bins for trading cards in transit.
 
 Waystation is a temporary home for cards on their way somewhere else: going out in the mail for a
