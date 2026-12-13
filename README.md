@@ -150,8 +150,6 @@ Print the key pusher at 100% infill.
 Brand names appear in this project only to describe which card supplies fit. Waystation isn't
 affiliated with or endorsed by any of these companies.
 
-- Magnetic holders include ONE-TOUCH holders from Ultra PRO.
-- Pocket card mailers include Armalope mailers from Card Shellz, LLC.
 - PSA, SGC and BGS (Beckett Grading Services) are grading brands of Collectors.
 - CGC is a brand of Certified Guaranty Company, part of the Certified Collectibles Group.
 - TAG is a brand of Technical Authentication & Grading, LLC.
